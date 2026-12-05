@@ -2,11 +2,8 @@ package edu.pitt.se;
 
 public class AppointmentScheduleStrategy implements DataProcessingStrategy {
 
+    
     public String process(String text) {
-        if (text == null || text.isBlank() {
-            return "Invalid appointment schedule: input text is empty.";
-        }
-
         String result = text;
 
         // Normalize time (simulated, naive way)
