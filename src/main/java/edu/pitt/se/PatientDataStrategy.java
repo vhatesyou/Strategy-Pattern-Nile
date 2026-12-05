@@ -2,15 +2,18 @@ package edu.pitt.se;
 
 public class PatientDataStrategy implements DataProcessingStrategy {
 
-    
+    @Override
     public String process(String text) {
-        if (text == null || text.isBlank() || !text.contains("Name") || !text.contains("Conition)) {
-            return "Invalid patient record: missing required 'Name' or 'Condition' field.";
+        String result = text;
+
+        // Check record structure
+        if (!result.contains("Name") || !result.contains("Condition")) {
+            return "Invalid patient record.";
         }
 
-// Anonymize name (naive)
- String result = text.replaceAll("Name: [A-Za-z ]+", "Name: *****");
+        // Anonymize name (naive)
+        result = result.replaceAll("Name: [A-Za-z ]+", "Name: *****");
 
-return "[PATIENT] " + result;
+        return "[PATIENT] " + result;
     }
 }
