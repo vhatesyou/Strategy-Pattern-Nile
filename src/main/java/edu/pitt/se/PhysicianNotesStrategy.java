@@ -2,11 +2,8 @@ package edu.pitt.se;
 
 public class PhysicianNotesStrategy implements DataProcessingStrategy {
 
+    @Override
     public String process(String text) {
-        if (text == null || text.isBlank()) {
-            return "Invalid physician notes: input text is empty.";
-        }
-
         String result = text;
 
         // Replace filler words
