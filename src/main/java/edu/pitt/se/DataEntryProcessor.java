@@ -15,3 +15,4 @@ public class DataEntryProcessor {
 
         return strategy.process(input);
     }
+}
