@@ -2,7 +2,7 @@ package edu.pitt.se;
 
 public class AppointmentScheduleStrategy implements DataProcessingStrategy {
 
-    
+    @Override
     public String process(String text) {
         String result = text;
 
